@@ -1,2 +1,2 @@
 Price 1=1000
-Price 2=1500
+Price 2=2500
